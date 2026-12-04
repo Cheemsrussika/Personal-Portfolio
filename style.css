@@ -17,6 +17,8 @@
       height: 15px;
       margin-right: 10px;
     }
+    display: flex;
+    align-items: center;
     font-size: 1.5em;
   }
 }
@@ -104,4 +106,27 @@
 
   background-color: #f8f9fa;
   border-top: 1px solid #dee2e6;
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: center;
+    .logo {
+      display: block;
+      margin-bottom: 10px;
+    }
+  }
+  .main-part {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "projects"
+      "work-experience"
+      "open-source-contributions"
+      "education";
+  }
+  .referal-container {
+    flex-direction: column;
+    align-items: center;
+  }
 }
