@@ -1,0 +1,107 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+.header {
+  background-color: #f8f9fa;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  text-align: center;
+  .logo {
+    img {
+      width: 15px;
+      height: 15px;
+      margin-right: 10px;
+    }
+    font-size: 1.5em;
+  }
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 15px;
+  margin: 0;
+  padding: 0;
+  li a {
+    text-decoration: none;
+    color: #007bff;
+    font-weight: bold;
+  }
+}
+.hero {
+  text-align: center;
+  padding: 50px 20px;
+  background-color: #e9ecef;
+  h1 {
+    font-size: 2.5em;
+    margin-bottom: 20px;
+  }
+  p {
+    font-size: 1.2em;
+    color: #6c757d;
+  }
+}
+.main-part {
+  display: grid;
+  margin: 20px;
+  gap: 5px;
+  grid-template-columns: 1fr 2fr 1fr;
+  grid-template-areas:
+    "projects work-experience education"
+    "projects open-source-contributions education";
+  > div {
+    padding: 20px;
+    background-color: #ffffff;
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+  }
+}
+.projects {
+  grid-area: projects;
+}
+.work-experience {
+  grid-area: work-experience;
+}
+.open-source-contributions {
+  grid-area: open-source-contributions;
+}
+.education {
+  grid-area: education;
+}
+.referal-container {
+  display: flex;
+  justify-content: center;
+  flex: 1;
+  gap: 20px;
+  margin: 20px;
+  .referal-content {
+    text-align: left;
+    border-radius: 10px;
+    padding: 20px;
+    border: 2px solid #dee2e6;
+    background-color: #f8f9fa;
+    p:not(:first-child) {
+      margin: 0;
+    }
+    .referal-author {
+      font-weight: bold;
+      margin-top: 10px;
+    }
+    .referal-author-title {
+      margin-bottom: 10px;
+      color: #4b48487e;
+    }
+  }
+}
+.footer {
+  text-align: center;
+  justify-content: center;
+
+  background-color: #f8f9fa;
+  border-top: 1px solid #dee2e6;
+}
